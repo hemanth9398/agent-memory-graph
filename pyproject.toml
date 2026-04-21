@@ -1,0 +1,20 @@
+[project]
+name = "tagbrain"
+version = "0.1.0"
+description = "Temporal Agent Graph Brain - A temporal knowledge graph for AI agent working memory and planning"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=2.2"]
+dev = ["pytest>=7.4", "pytest-asyncio>=0.23", "mypy>=1.8"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
